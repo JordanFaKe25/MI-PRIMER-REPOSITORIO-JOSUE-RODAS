@@ -1,6 +1,6 @@
 # GrupoC_escapa-de-la-chamba_rodas-josue
 ## Integrantes: 
-- Candelario Wilson
+- Candelario Wilson(wilsoncandelario33)
 - Rosado Cristopher (cristopherrosado174-source)
 - Alvarado Eli (Franks1-create)
 - Gomez Juan (Thecashff)
