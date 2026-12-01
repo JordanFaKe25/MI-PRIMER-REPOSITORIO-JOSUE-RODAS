@@ -6,7 +6,7 @@
 - Gomez Juan (Thecashff)
 - Lopez Cristopher (Cristop2045G)
 - Chele Angel (junior02chele-creator)
-- Rodas Josue (jordanFaKe25)
+- Rodas Josue (jordanFaKe25) 
 .
 ## Introducción:
 
