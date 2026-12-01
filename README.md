@@ -6,7 +6,7 @@
 - Gomez Juan
 - Lopez Cristopher
 - Chele Angel
-- Rodas Josue 
+- Rodas Josue
 
 ## Introducción:
 
