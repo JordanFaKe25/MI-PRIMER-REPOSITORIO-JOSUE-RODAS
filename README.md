@@ -4,7 +4,7 @@
 - Candelario Wilson
 - Rosado Cristopher
 - Alvarado Eli
-- Gomez Juan
+- Gomez Juan (Thecashff)
 - Lopez Cristopher
 - Chele Angel (junior02chele-creator)
 - Rodas Josue
