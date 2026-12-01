@@ -3,7 +3,7 @@
 ## Integrantes: 
 - Candelario Wilson
 - Rosado Cristopher
-- Alvarado Eli
+- Alvarado Eli (Franks1-create)
 - Gomez Juan (Thecashff)
 - Lopez Cristopher
 - Chele Angel (junior02chele-creator)
