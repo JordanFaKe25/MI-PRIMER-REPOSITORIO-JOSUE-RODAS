@@ -5,7 +5,7 @@
 - Rosado Cristopher
 - Alvarado Eli (Franks1-create)
 - Gomez Juan (Thecashff)
-- Lopez Cristopher
+- Lopez Cristopher (Cristop2045G)
 - Chele Angel (junior02chele-creator)
 - Rodas Josue (jordanFaKe25)
 .
