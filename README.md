@@ -6,7 +6,7 @@
 - Alvarado Eli
 - Gomez Juan
 - Lopez Cristopher
-- Chele Angel
+- Chele Angel (junior02chele-creator)
 - Rodas Josue
 .
 ## Introducción:
