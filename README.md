@@ -8,7 +8,7 @@
 - Lopez Cristopher
 - Chele Angel
 - Rodas Josue
-
+.
 ## Introducción:
 
 Nuestro proyecto está inspirado en una fábrica de chocolate que, durante el desarrollo del juego, se ve afectada por un sabotaje que provoca la explosión de uno de sus tostadores y ocasiona daños importantes en las instalaciones. A partir de este acontecimiento, los jugadores deberán encontrar la manera de escapar de la fábrica, superando diferentes obstáculos, resolviendo acertijos y completando desafíos que encontrarán a lo largo de la partida. La historia busca mantener al jugador atento y motivado, ya que cada etapa representa un nuevo reto que deberá superar para continuar avanzando.
